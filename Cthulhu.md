@@ -1,6 +1,4 @@
-# Cthulhu :skull:
-
-The ```Cthulhu``` system implements the different mutation systems:
+The ```Cthulhu``` :skull: system implements the different mutation systems:
 
 ## Dumb fuzzing :monkey:
 

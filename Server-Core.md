@@ -1,5 +1,3 @@
-# BrundleFuzzServer.py
-
 I tried to keep the server ```core``` system to a minimum as well.
 
 ## Operation

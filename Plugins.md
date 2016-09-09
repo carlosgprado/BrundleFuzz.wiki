@@ -1,5 +1,3 @@
-# Plugins
-
 The ```plugin``` system is very simple. Located under ```mutations```.
 
 A class Plugins with only two methods:

@@ -1,5 +1,3 @@
-# General
-
 The crash_analysis module was based on Winappdbg before. However, I had some issues regarding hangs and decided to change it to use an external module (_BugId_)
 
 ## Structural Overview

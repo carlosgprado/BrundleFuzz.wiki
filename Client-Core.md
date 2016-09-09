@@ -1,5 +1,3 @@
-# BrundleFuzzClient.py
-
 I tried to keep the client ```core``` system to a minimum.
 
 ## Operation

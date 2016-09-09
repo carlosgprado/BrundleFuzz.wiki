@@ -1,5 +1,3 @@
-# Gotchas
-
 Here I document some issues that come every time to bite me in the ass.
 
 ### Mutations not coming from samples
