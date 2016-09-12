@@ -15,36 +15,36 @@ Both communicate via RabbitMQ RPC with:
 ### Client
 
 * helpers
-    * [common](client_common.md)
-    * [crash_analysis](Crash-Analysis.md)
-    * [fileops](client_fileops.md)
-    * [__rpc_client__](rpc_client.md)
-    * [utils](client_utils.md)
+    * [common](client_common)
+    * [crash_analysis](Crash-Analysis)
+    * [fileops](client_fileops)
+    * [__rpc_client__](rpc_client)
+    * [utils](client_utils)
 
-* [__BrundleFuzzClient.py__](Client-Core.md)
+* [__BrundleFuzzClient.py__](Client-Core)
 
 ### Server
 
 * helpers
-    * [mutations](mutations.md)
-    * [bitmap](bitmap.md)
-    * [common](common.md)
-    * [__cthulhu__](Cthulhu.md)
-    * [database](database.md)
-    * [fileops](server_fileops.md)
-    * [queue](queue.md)
-    * [__rpc_server__](Rpc-Server.md)
-    * [utils](server_utils.md)
+    * [mutations](mutations)
+    * [bitmap](bitmap)
+    * [common](common)
+    * [__cthulhu__](Cthulhu)
+    * [database](database)
+    * [fileops](server_fileops)
+    * [queue](queue)
+    * [__rpc_server__](Rpc-Server)
+    * [utils](server_utils)
 
-* [plugins](Plugins.md)
-* [__BrundleFuzzServer.py__](Server-Core.md)
-* [BrundleFuzzWeb.py](website.md)
+* [plugins](Plugins)
+* [__BrundleFuzzServer.py__](Server-Core)
+* [BrundleFuzzWeb.py](website)
 
-[Third Party Software](Third-Party.md)
+[Third Party Software](Third-Party)
 
 ## Gotchas
 
-A non-exhaustive list of [known issues](Gotchas.md)
+A non-exhaustive list of [known issues](Gotchas)
 ## Getting it
 
 Clone it from here:
