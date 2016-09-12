@@ -6,6 +6,7 @@ Thousand miles overview:
 
 * Windows clients (Python, C++)
 * Linux clients (Python, C++)
+
 Both communicate via RabbitMQ RPC with:
 * Linux server (Python, third party stuff)
 
